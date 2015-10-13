@@ -1,5 +1,6 @@
 # Framework
-* Syntax for logs, roots, etc. (functions)
+* ✓ Syntax for logs, roots, etc. (functions)
+* Add trig functions
 * Support for quadratics, polynomials, etc.
 
 # GUI
